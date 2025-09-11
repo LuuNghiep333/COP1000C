@@ -2,11 +2,13 @@
 #include <string> 
 #include <algorithm>
 using namespace std;
+
 void mode (string &pick, string &vote);
 void quiz (int question, string &answer);
 void practice (string &guess, int &score);
 void test (string &guess, int &score);
 void asianTest(string &guess, int &score);
+
 int main()
 {
     string vote, pick, guess;
@@ -29,6 +31,7 @@ int main()
     }
     return 0;
 }
+
 void mode(string &pick, string &vote)
 {
     string guess;
@@ -69,6 +72,7 @@ void mode(string &pick, string &vote)
         mode(pick, vote);
     }
 }
+
 void quiz(int question, string &answer)
 {   
     string display[10][6]
@@ -101,6 +105,7 @@ void quiz(int question, string &answer)
     cout << "d. " << display[question][4] << endl;
     answer = display[question][5];
 }
+
 void practice(string &guess, int &score)
 {
     string answer;
@@ -142,6 +147,7 @@ void practice(string &guess, int &score)
     }
     cout << "\nHighest Score: " << score << endl;
 }
+
 void test(string &guess, int &score)
 {
     string answer;
@@ -163,6 +169,7 @@ void test(string &guess, int &score)
     }
     cout << "\nOverall Score: " << score << endl;
 }
+
 void asianTest(string &guess, int &score)
 {
     int question;
