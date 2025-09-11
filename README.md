@@ -14,3 +14,9 @@ Design a program for a multiple-choice test with 10 questions with the following
 1. Users are allowed to answer only once for each question. 
 2. After that, the program displays the next question without showing the result of the current question. 
 3. After users have completed the test, display their details and overall score.
+
+##Exercises
+1.
+2.
+3.
+4. Write a program that reads in a product ID (an integer) and its rating (a floating-point number) for no more than 20 products, stopping when a product ID of 0 is read in and not counting this product. Then, print out the IDs of all products with an above-average rating.
