@@ -17,12 +17,12 @@ Design a program for a multiple-choice test with 10 questions with the following
 # Additional Rules 
 1. In this multiple-choice question game, you should expect to enter only 1 character, or else you will receive a lack of functionality or “somehow even  bad luck for each choice you made”. Therefore, beware of the trap if you decide to add hundreds of random words. 
 2. For string variables, we cannot use the functions "toupper" or "tolower". Therefore, we can convert them using "#include <algorithm>" with the function "transform". For example, "transform(input.begin(), input.end(), input.begin(), ::toupper)" will print "INPUT" and "transform(input.begin(), input.end(), input.begin(), ::tolower)" will print "input". 
-3.  This game is welcome to everyone, no matter how horrible or badass you are, to beat those quizzes. Therefore, the name will be unnecessary. For the Y/N quizzes, you can only choose either Y/N or y/n, not yes or no. Except that you get into practice mode after you finish, because you are serious about the quiz.
+3.  This game is open to everyone, no matter how horrible or badass you are, to beat those quizzes. Therefore, the name will be unnecessary. For the Y/N quizzes, you can only choose either Y/N or y/n, not yes or no. Except that you get into practice mode after you finish, because you are serious about the quiz.
 4. For the entrance, if you try to refuse the quiz, you should receive a message that goes beyond the talent of those who enter a random letter. You can  copy the link to find out how you reached that ending, and hope you don't ask why or how you do that. 
 5. As if this were a multiple-choice question game, you should expect that if your answer isn't A, B, C, or D, it will always be wrong. Therefore, fellows who like to do the reverse will receive -1 point in practice mode. 
 6. In the test mode, users will not face the same tragedy as in rule 4. Instead,  whether  the answer  is  right  or  wrong  or  whatever  you  enter  to  mess up the quiz, the question will keep rolling until the last question. Moreover, there will be no more congratulations at the end because you are supposed to prepare for the test. “Hehe, you are taking a test, not a game.”
 
-#  Q/A for The Ending
+##  Q/A for The Ending
 ### 1. Why Bruh Ending?! 
 Answer: "What to expect if you cannot answer the Y/N quiz…"
 ### 2. Why "void asianTest()"??? 
